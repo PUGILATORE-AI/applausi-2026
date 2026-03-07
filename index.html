@@ -501,7 +501,7 @@
         </div>
 
         <div class="message error" id="errorMessage">
-            <i class="fas fa-exclamation-circle"></i> Errore: impossibile accedere al microfono. Controlla i permessi.
+            <i class="fas fa-exclamation-circle"></i> Pronti: Si Vota.
         </div>
 
         <div class="app-container">
@@ -514,7 +514,7 @@
                     <div class="participant-name" id="currentParticipantName">Arlecchino</div>
                 </div>
 
-                <div class="timer" id="timer">15</div>
+                <div class="timer" id="timer">11</div>
 
                 <div class="meter-container">
                     <div class="score-label">LIVELLO APPLAUSI</div>
@@ -629,7 +629,7 @@
         let currentParticipantIndex = 0;
         let isVoting = false;
         let timerInterval;
-        let timeLeft = 15;
+        let timeLeft = 11;
         let audioContext;
         let analyser;
         let microphone;
@@ -741,7 +741,7 @@
             }
             
             isVoting = true;
-            timeLeft = 15;
+            timeLeft = 11;
             currentVolume = 0;
             maxVolume = 0;
             totalVolume = 0;
